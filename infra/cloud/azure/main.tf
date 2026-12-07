@@ -42,6 +42,7 @@ resource "azurerm_kubernetes_cluster" "lab" {
   }
   api_server_access_profile { authorized_ip_ranges = [var.operator_cidr] }
   identity { type = "SystemAssigned" }
+  node_provisioning_profile { mode = "Manual" }
   default_node_pool {
     name            = "system"
     node_count      = 1
