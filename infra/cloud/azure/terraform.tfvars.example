@@ -1,0 +1,5 @@
+name = "hafta9-lab"
+location = "westeurope"
+subscription_id = "ABONELIK_KIMLIGI"
+operator_cidr = "203.0.113.10/32"
+kubernetes_version = "BOLGEDE_DESTEKLENEN_GA_SURUM"
