@@ -1,0 +1,6 @@
+name = "hafta9-lab"
+project_id = "BULUT_PROJE_KIMLIGI"
+region = "europe-west1"
+zone = "europe-west1-b"
+operator_cidr = "203.0.113.10/32"
+kubernetes_version = "REGULAR_KANALINDA_DESTEKLENEN_SURUM"
